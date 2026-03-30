@@ -1,3 +1,107 @@
 @charset "UTF-8";
 /* CSS Document */
 
+body {
+	background-image: url("../images/Screenshot 2026-03-30 at 4.11.29 PM.png");
+}
+
+
+button {
+  display: inline-block;
+  padding: 15px 25px;
+  font-size: 24px;
+	font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: #000000;
+  background-color:darkcyan;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 9px #999;
+}
+
+button:active {
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
+	background-color: greenyellow;
+}
+
+.buttonbox {
+	display: inline-block;
+  font-size: 24px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  color: #000000;
+  border: none;
+  border-radius: 15px;
+	margin-bottom: 30px;
+}
+
+.buttonbox:hover {
+  box-shadow: 0 16px 24px 0 rgba(0,0,0,1);
+}
+
+.container {
+	padding: 35px;
+	margin-bottom: 30px;
+	margin-right: auto;
+	margin-left: auto;
+	text-align: center;
+}
+
+.topbox {
+	display: inline-block;
+	background-image: url("../images/istockphoto-951635032-612x612.jpg");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	width: 600px;
+	height: 400px;
+	align-content: center;
+	justify-content: center;
+}
+
+.topbox p {
+	font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-size: 24px;
+	color: floralwhite;
+	text-shadow: 0 4px 8px 0 rgba(0,0,0,1);
+}
+
+.resultzone {
+	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.7);
+  transition: 0.3s;
+  border-radius: 5px; /* Rounded corners */
+  width: 800px; /* Set a specific width */
+	height: 500px;
+	padding: 2px 16px;
+	margin-bottom: 30px;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url("../images/360_F_1529756770_l1JJdkZM5c0jdkEpWI2EM5MNVrF3UWmU.jpg");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	align-content: center;
+	justify-content: center;
+}
+
+.resultcontainer {
+	width: 550px;
+	display: inline-block;
+}
+
+.resultcontainer p {
+	font-family:"Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+	font-size: 24px;
+}
+
+h1 {
+	font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", "sans-serif";
+	font-size: 70px;
+	color: deepskyblue;
+	text-shadow: 0 20px 20px 0 rgba(0,0,0,1);
+}
+
